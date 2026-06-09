@@ -1,0 +1,295 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  -webkit-font-smoothing: antialiased;
+}
+
+
+html,
+body {
+  height: 100%;
+}
+
+.App {
+  background: #fff;
+  border-radius: 4px;
+  box-shadow: 2px 4px 6px rgba(0, 0, 0, 0.2);
+  /* max-width: 615px;
+  padding-bottom: 66px;
+  padding-top: 20%;
+  text-align: center;
+  width: 90%; */
+}
+.App > .logo {
+  max-width: 40%;
+}
+.App > .form {
+  margin-bottom: 98px;
+  margin-top: 41px;
+  text-align: center;
+}
+
+.input-group {
+  margin-bottom: 22px;
+}
+.input-group:nth-last-child(-n + 2) {
+  margin-bottom: 50px;
+}
+.input-group > label,
+.input-group > input {
+  font-family: 'Roboto', sans-serif;
+  max-width: 420px;
+  text-align: left;
+  width: 20%;
+  padding: 0px 0px 0px 30px;
+}
+.input-group > label {
+  /* color: #676767; */
+  /* display: inline-block; */
+  /* margin-bottom: 0.375rem; */
+  font-weight: 600;
+  font-size: 24px;
+}
+.input-group > input {
+  border-radius: 4px;
+  color: #676767;
+  font-size: 26px;
+  height: 40px;
+  outline: 0;
+  padding: 0 15px;
+  transition: all 0.3s;
+  width: 100%;
+}
+.input-group > input:focus {
+  background: #fff;
+  border-color: #c4c4c4;
+}
+.input-group > input::placeholder {
+  color: #c4c4c4;
+  font-size: 20px;
+}
+
+button {
+  border-radius: 5px;
+  border: none;
+  color: #fff;
+  cursor: pointer;
+  font-family: 'Open Sans', sans-serif;
+  font-size: 18px;
+  font-weight: bold;
+  letter-spacing: 1px;
+  max-width: 420px;
+  outline: 0;
+  padding: 10px 0;
+  transition: background 0.3s;
+  width: 80%;
+  display: block;
+}
+button.primary {
+  background: #f58733;
+}
+button.primary:hover {
+  background: #ea6c0b;
+}
+button.secondary {
+  background: #c1d7aa;
+}
+button.secondary:hover {
+  background: #a8c787;
+}
+.dropdown {
+  margin: 0 auto;
+  z-index: 10000;
+  width: 300px;
+  position: relative;
+}
+.dropdown,
+.dropdown * {
+  z-index: 10;
+}
+.dropdown .dropdown-btn {
+  cursor: pointer;
+  background: white;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px;
+  background: white;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  color: #777;
+  font-weight: 500;
+}
+.dropdown-content {
+  position: absolute;
+  /* top: 110%; */
+  left: 0;
+  width: 100%;
+  box-shadow: 0 0 10px 5px rgba(0, 0, 0, 0.07);
+}
+.dropdown-content .item {
+  padding: 10px;
+  cursor: pointer;
+}
+.dropdown-content .item:hover {
+  background: #fcfcfc;
+}
+
+button {
+  z-index: -1;
+  /* display: block; */
+  width: 100%;
+  margin: 18px auto;
+}
+
+.reponsecontent{
+  font-size: 24px;
+  display: inline-block;
+  font-weight: 600;
+  font-size: 24px;
+}
+
+.reponsecontentarea{
+  width: 98%;
+  height: 50%;
+  padding: 12px 20px;
+  box-sizing: border-box;
+  border: 2px solid #ccc;
+  border-radius: 4px;
+  background-color: #f8f8f8;
+  font-size: 26px;
+  resize: none;
+}
+
+.groupDiv{
+  width : 100%;
+  display: flex;
+}
+
+.groupChild
+{
+  width : 50%;
+}
+
+.labelAlign
+{
+  display: inline-flex;
+  width: 50%;
+  font-size: 22px;
+  justify-content: center;
+}
+
+.selectTransactionLabel
+{
+  font-size: 30px;
+  margin: 8px 32px 9px 47px;
+  margin-bottom: auto;
+  position: relative;
+  padding: 7px 6px 5px 11px;
+}
+
+.selectInput
+{
+  width:15%;
+  height : 40px;
+  font-size: 22px;
+}
+
+.form{
+  display: none;
+}
+
+.formTransaction
+{
+	height : 150px;
+  text-align: center;
+}
+
+.formTransactionDiv
+{
+	margin: 22px 4px 6px 22px;
+    padding: 15px 4px 13px 28px;
+}
+
+.formTransactionLabel
+{
+	margin: 14px 14px 12px 34px;
+    display: inline-block;
+}
+
+.selectInputLoadchannel
+{
+  width:41%;
+  height : 40px;
+  font-size: 22px;
+}
+
+.labelAlignMcc
+{
+  display: inline-flex;
+  width: 50%;
+  font-size: 22px;
+  justify-content: left;
+}
+
+.popup {
+  display: none;
+  position: fixed;
+  padding: 10px;
+  width: 50%;
+  left: 35%;
+  margin-left: -150px;
+  height: 50%;
+  top: 25%;
+  margin-top: -100px;
+  background: #FFF;
+  border: 3px solid #F04A49;
+  z-index: 20;
+}
+
+#popup:after {
+  position: fixed;
+  content: "";
+  top: 0;
+  left: 0;
+  bottom: 0;
+  right: 0;
+  background: rgba(0,0,0,0.5);
+  z-index: -2;
+}
+
+#popup:before {
+  position: absolute;
+  content: "";
+  top: 0;
+  left: 0;
+  bottom: 0;
+  right: 0;
+  background: #FFF;
+  z-index: -1;
+}
+
+.popupdisplay
+{
+  display:none;
+}
+
+.popupclosebutton{
+  width: 100%;
+    margin: 18px auto;
+    border-radius: 5px;
+    border: none;
+    cursor: pointer;
+    font-family: 'Open Sans', sans-serif;
+    font-size: 18px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    max-width: 420px;
+    outline: 0;
+    padding: 10px 0;
+    transition: background 0.3s;
+    width: 80%;
+    display: block;
+    color:black;
+}

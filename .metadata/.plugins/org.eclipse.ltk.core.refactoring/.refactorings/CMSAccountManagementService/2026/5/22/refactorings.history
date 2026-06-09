@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring accessors="true" comment="Delete 3 elements from project &apos;CMSAccountManagementService&apos;&#x0D;&#x0A;- Original project: &apos;CMSAccountManagementService&apos;&#x0D;&#x0A;- Original elements:&#x0D;&#x0A;     rename-ams-to-ams.sh&#x0D;&#x0A;     rename-ams-to-card.sh&#x0D;&#x0A;     rename-sequro-to-card.sh.save" description="Delete elements" element1="rename-ams-to-ams.sh" element2="rename-ams-to-card.sh" element3="rename-sequro-to-card.sh.save" elements="0" flags="589830" id="org.eclipse.jdt.ui.delete" resources="3" stamp="1780056248648" subPackages="false" version="1.0"/>
+</session>

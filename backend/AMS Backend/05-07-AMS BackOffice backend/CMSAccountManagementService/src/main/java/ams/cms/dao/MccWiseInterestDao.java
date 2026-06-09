@@ -1,0 +1,22 @@
+package ams.cms.dao;
+
+import java.util.List;
+
+import ams.cms.model.MccWiseInterestModel;
+import ams.cms.util.ProcessWebResponse;
+
+public interface MccWiseInterestDao extends GenericDao<MccWiseInterestModel> 
+{
+	List<MccWiseInterestModel> getMccWiseInterest(MccWiseInterestModel mccWiseInterestModel);
+	
+	Boolean validateMccWiseInterst(MccWiseInterestModel mccWiseInterestModel);
+
+	List<MccWiseInterestModel> getMccWiseInterestView(MccWiseInterestModel mccWiseInterestModel);
+	
+	String getGracePeriod(String accountType);
+
+	ProcessWebResponse getMccWiseInterestViewPaginationData(MccWiseInterestModel mccWiseInterestModel, long pageno,
+			long rwcount);
+
+	ProcessWebResponse getMcWiseInterestViewSearch(String keyword, String pageno, int offset);
+}

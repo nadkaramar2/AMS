@@ -1,0 +1,3 @@
+function Amount(num){
+
+}
